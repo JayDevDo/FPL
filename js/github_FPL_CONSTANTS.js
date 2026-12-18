@@ -62,9 +62,9 @@ getCI = ()=>{ callIndexer++; return callIndexer.toString() ; }
 
 let gamesOverview = {
 		fixedColumns: 3,
-		finishedRounds: 14,
-		currentRnd: 15,
-		evWndw: { 'direction': 1 , 'start': 15, 'rounds': 7, 'end': 21 },
+		finishedRounds: 15,
+		currentRnd: 16,
+		evWndw: { 'direction': 1 , 'start': 16, 'rounds': 8, 'end': 23 },
 		locks: [ false, false, false ],
 		locked: false,
 		dfDisplay: {
